@@ -1,0 +1,4 @@
+# ORDO GitHub Issue Ingestion - Project Dependencies
+requests
+pytest
+pytest-anyio
