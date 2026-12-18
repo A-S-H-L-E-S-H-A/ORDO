@@ -2,3 +2,13 @@
 requests
 pytest
 pytest-anyio
+pytest-asyncio
+sqlalchemy
+alembic
+psycopg2-binary
+pydantic
+pydantic-settings
+pgvector
+asyncpg
+greenlet
+psycopg2-binary

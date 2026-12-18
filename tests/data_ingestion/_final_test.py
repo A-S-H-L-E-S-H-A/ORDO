@@ -1,11 +1,17 @@
 import os
-os.environ['ORDO_GITHUB_REPOSITORY'] = 'PowerShell/PowerShell'
-os.environ['GITHUB_TOKEN'] = 'ghp_test123'
-
 import sys
-sys.path.insert(0, 'C:/Users/SangeethaDola/Project/ORDO/packages')
-sys.path.insert(0, 'C:/Users/SangeethaDola/Project/ORDO')
+from pathlib import Path
 
+# Get the ORDO project root dynamically
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+
+# Add project root to Python import path
+sys.path.insert(0, str(PROJECT_ROOT))
+
+# Configure ingestion environment
+os.environ["ORDO_GITHUB_REPOSITORY"] = "PowerShell/PowerShell"
+
+# Do not hardcode a GitHub token
 from packages.data_ingestion.config import IngestionConfig
 config = IngestionConfig.from_env()
 print('1. Config.from_env(): OK')
