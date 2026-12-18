@@ -218,3 +218,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Frontend dependencies
+**/node_modules/
+
+# Build output
+**/dist/
+
+# Test and coverage output
+**/coverage/
+
+# TypeScript cache
+**/*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+!.env.example
