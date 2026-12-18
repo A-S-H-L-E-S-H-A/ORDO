@@ -11,3 +11,4 @@ pydantic-settings
 pgvector
 asyncpg
 greenlet
+psycopg2-binary

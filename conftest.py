@@ -23,11 +23,11 @@ for _path in (str(PROJECT_ROOT), str(STORAGE_SRC)):
 # Defaults for required configuration. Workflow-provided values win.
 os.environ.setdefault(
     "DATABASE_URL",
-    "postgresql+asyncpg://postgres:postgres@localhost:5432/ordo",
+    "postgresql+psycopg2://postgres:postgres@localhost:5432/ordo",
 )
 os.environ.setdefault(
     "DATABASE_URL_UNPOOLED",
-    "postgresql://postgres:postgres@localhost:5432/ordo",
+    "postgresql+psycopg2://postgres:postgres@localhost:5432/ordo",
 )
 os.environ.setdefault("ORDO_GITHUB_REPOSITORY", "PowerShell/PowerShell")
 os.environ.setdefault("GITHUB_TOKEN", "")
