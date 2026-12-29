@@ -33,6 +33,17 @@ class Settings(BaseSettings):
             value = value.replace("?ssl=require&ssl=require", "?ssl=require")
         return value
 
+    @field_validator("database_url_unpooled")
+    @classmethod
+    def normalize_database_url_unpooled(cls, value: str) -> str:
+        scheme = value.split("://", 1)[0].lower()
+        if scheme == "postgresql":
+            value = value.replace("://", "+psycopg2://", 1)
+        elif scheme == "postgresql+psycopg":
+            # Project dependencies use psycopg2; normalize the v3 driver scheme.
+            value = value.replace("postgresql+psycopg://", "postgresql+psycopg2://", 1)
+        return value
+
     model_config = SettingsConfigDict(
         env_file=Path(__file__).resolve().parents[2] / ".env",
         env_file_encoding="utf-8",
