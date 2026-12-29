@@ -1,8 +1,12 @@
 #!/usr/bin/env python
 """Test script - documents that API integration requires GitHub token config."""
 import sys
-sys.path.insert(0, 'C:/Users/SangeethaDola/Project/ORDO/packages')
-sys.path.insert(0, 'C:/Users/SangeethaDola/Project/ORDO')
+from pathlib import Path
+
+_PROJECT_ROOT = Path(__file__).resolve().parents[2]
+for _entry in (_PROJECT_ROOT, _PROJECT_ROOT / "packages"):
+    if str(_entry) not in sys.path:
+        sys.path.insert(0, str(_entry))
 
 # Test all functional modules without API calls
 from packages.data_ingestion.config import IngestionConfig

@@ -1,0 +1,143 @@
+:root {
+  /* Typography */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  --font-mono: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.5rem;
+  --font-size-2xl: 2rem;
+
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.7;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-pill: 999px;
+
+  /* Layout / breakpoints (reference values) */
+  --breakpoint-sm: 480px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1440px;
+  --content-max-width: 1200px;
+
+  /* Motion */
+  --transition-fast: 150ms ease;
+  --transition-normal: 220ms ease;
+}
+
+:root,
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  /* Canvas / surfaces */
+  --color-canvas: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F1F5F9;
+  --color-surface-elevated: #FFFFFF;
+
+  /* Borders */
+  --color-border: #E2E8F0;
+  --color-border-strong: #CBD5E1;
+
+  /* Text */
+  --color-text: #0F172A;
+  --color-text-muted: #475569;
+  --color-text-subtle: #64748B;
+  --color-text-inverse: #FFFFFF;
+
+  /* Accent - ORDO Blue Theme */
+  --color-accent: #2563EB;
+  --color-accent-hover: #1E40AF;
+  --color-accent-soft: #EFF6FF;
+  --color-accent-contrast: #FFFFFF;
+
+  /* Status */
+  --color-success: #16A34A;
+  --color-success-soft: #DCFCE7;
+  --color-warning: #F59E0B;
+  --color-warning-soft: #FEF3C7;
+  --color-danger: #DC2626;
+  --color-danger-soft: #FEE2E2;
+  --color-info: #2563EB;
+  --color-info-soft: #EFF6FF;
+
+  /* Focus / overlay */
+  --color-focus: #2563EB;
+  --color-focus-ring: rgba(37, 99, 235, 0.2);
+  --color-overlay: rgba(15, 23, 42, 0.45);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 10px 24px rgba(15, 23, 42, 0.12);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Canvas / surfaces */
+  --color-canvas: #0F172A;
+  --color-surface: #1E293B;
+  --color-surface-muted: #334155;
+  --color-surface-elevated: #1E293B;
+
+  /* Borders */
+  --color-border: #334155;
+  --color-border-strong: #475569;
+
+  /* Text */
+  --color-text: #F8FAFC;
+  --color-text-muted: #94A3B8;
+  --color-text-subtle: #64748B;
+  --color-text-inverse: #0F172A;
+
+  /* Accent - ORDO Blue Theme (adjusted for dark) */
+  --color-accent: #60A5FA;
+  --color-accent-hover: #93C5FD;
+  --color-accent-soft: #1E3A5F;
+  --color-accent-contrast: #0F172A;
+
+  /* Status */
+  --color-success: #4ADE80;
+  --color-success-soft: #064E3B;
+  --color-warning: #FBBF24;
+  --color-warning-soft: #78350F;
+  --color-danger: #F87171;
+  --color-danger-soft: #7F1D1D;
+  --color-info: #60A5FA;
+  --color-info-soft: #1E3A5F;
+
+  /* Focus / overlay */
+  --color-focus: #60A5FA;
+  --color-focus-ring: rgba(96, 165, 250, 0.28);
+  --color-overlay: rgba(2, 6, 23, 0.6);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
