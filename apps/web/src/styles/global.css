@@ -111,8 +111,10 @@ button:focus-visible, a:focus-visible {
 
 /* Utility layout foundations */
 .container {
-  width: min(100% - 2rem, var(--content-max-width));
+  width: 100%;
+  max-width: 100%;
   margin-inline: auto;
+  padding-inline: clamp(1rem, 2vw, 2.5rem);
 }
 
 .surface {
@@ -168,7 +170,7 @@ button:focus-visible, a:focus-visible {
 
 @media (max-width: 768px) {
   .container {
-    width: min(100% - 1.5rem, var(--content-max-width));
+    padding-inline: 1rem;
   }
 }
 

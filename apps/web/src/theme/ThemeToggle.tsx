@@ -16,7 +16,6 @@ export function ThemeToggle() {
       <span className="theme-toggle__indicator" aria-hidden="true">
         {isDark ? 'Dark' : 'Light'}
       </span>
-      <span className="theme-toggle__label">{isDark ? 'Theme: Dark' : 'Theme: Light'}</span>
     </button>
   )
 }
